@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>قائمة مهامي</title>
+  <link rel="stylesheet" href="tode.css">
+</head>
+<body>
+  <div class="box">
+    <h2>قائمة مهامي 📝</h2>
+    <input type="text" id="taskInput" placeholder="اكتب مهمتك هنا...">
+    <button onclick="addTask()">إضافة</button>
+    <ul id="taskList"></ul>
+    <p id="counter" style="margin-top: 15px; font-weight: bold"></p>
+    <button onclick="clearAll()" style="background:#dc2626; margin-top:10px;">مسح الكل</button>
+  </div>
+  <script src="todo.js"></script>
+</body>
+</html>
